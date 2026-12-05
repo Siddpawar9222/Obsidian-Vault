@@ -128,8 +128,3 @@ Sorting based on these values → **[2, 24, 45, 66, 75, 90, 170, 802]** ✅ **So
 
 ---
 
-### Code:
-
-```java
-
-```

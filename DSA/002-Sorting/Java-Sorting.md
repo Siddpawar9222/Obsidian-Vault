@@ -291,7 +291,7 @@ In `int[][] intervals`:
 - **`Collections.sort(list)` vs. `Arrays.sort(array)`**:
   - `Collections.sort()` sorts lists (`List<T>`).
   - `Arrays.sort()` sorts arrays (`T[]` or primitive arrays).
-- **`Comparator<T>`**: Defines custom sorting logic for objects of type `T`.
+**Traditional Binary Search**- **`Comparator<T>`**: Defines custom sorting logic for objects of type `T`.
 - **`compare(a, b)` Return Rules**:
   - Negative (`< 0`) $\rightarrow$ `a` comes first.
   - Zero (`0`) $\rightarrow$ equal (keep relative position).
