@@ -15,3 +15,6 @@
 - Sort Transformed Array
     
 - Find K Closest Elements
+
+ Sorting using Comparator Problem : 
+ [1636. Sort Array by Increasing Frequency](https://leetcode.com/problems/sort-array-by-increasing-frequency/)  /  [451. Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/)
