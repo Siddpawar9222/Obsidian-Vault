@@ -14,18 +14,14 @@ VPC Endpoints
 Public vs Private IP
 DNS and Route 53
 VPC Flow Logs
-8
+
 NACL need to learn :
 Ephemeral ports and return traffic.
 Why NACLs need explicit inbound and outbound rules.
 How NACLs affect NAT Gateway traffic.
 How to troubleshoot blocked connections.
 
-AWS session Manager and Systems Managers
-
-
-
-Hdhhehheh
+AWS session Manager and Systems Manager
 
 
 
