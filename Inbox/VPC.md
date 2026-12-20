@@ -21,4 +21,15 @@ Why NACLs need explicit inbound and outbound rules.
 How NACLs affect NAT Gateway traffic.
 How to troubleshoot blocked connections.
 
-AWS session Manager and Systems Managerx`
+AWS session Manager and Systems Manager
+
+
+
+
+
+
+
+
+
+
+
